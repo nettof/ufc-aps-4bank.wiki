@@ -12,7 +12,7 @@
 
 #### Exemplo de operação: Transferência
 
-![](https://github.com/nettof/ufc-aps-4bank/blob/master/transfer.jpeg)
+![](https://github.com/nettof/ufc-aps-4bank/blob/master/transferencia1.jpeg)
 
 #### Exemplo de operação: Depósito
 
