@@ -1,0 +1,5 @@
+* ### [Depósito com o App](https://github.com/nettof/ufc-aps-4bank/blob/master/Dep%C3%B3sito%20c_%20AppCC.png)
+* ### [Depósito com o Cartão](https://github.com/nettof/ufc-aps-4bank/blob/master/Dep%C3%B3sito%20c_%20Cart%C3%A3oCC.png)
+* ### [Saque com o App](https://github.com/nettof/ufc-aps-4bank/blob/master/Saque%20c_%20AppCC.png)
+* ### [Saque com o Cartão](https://github.com/nettof/ufc-aps-4bank/blob/master/Saque%20c_%20Cart%C3%A3oCC.png)
+* ### [Transferência](https://github.com/nettof/ufc-aps-4bank/blob/master/Tranfer%C3%AAnciaCC.png)
