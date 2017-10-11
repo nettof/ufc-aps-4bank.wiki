@@ -1,5 +1,5 @@
-* ### [CDU02 - Realizar depósito: Depósito com o App](https://github.com/nettof/ufc-aps-4bank/blob/master/Dep%C3%B3sito%20c_%20AppCC.png)
-* ### [CDU02 - Realizar depósito: Depósito com o Cartão](https://github.com/nettof/ufc-aps-4bank/blob/master/Dep%C3%B3sito%20c_%20Cart%C3%A3oCC.png)
 * ### [CDU01 - Realizar saque: Saque com o App](https://github.com/nettof/ufc-aps-4bank/blob/master/Saque%20c_%20AppCC.png)
 * ### [CDU01 - Realizar saque: Saque com o Cartão](https://github.com/nettof/ufc-aps-4bank/blob/master/Saque%20c_%20Cart%C3%A3oCC.png)
+* ### [CDU02 - Realizar depósito: Depósito com o App](https://github.com/nettof/ufc-aps-4bank/blob/master/Dep%C3%B3sito%20c_%20AppCC.png)
+* ### [CDU02 - Realizar depósito: Depósito com o Cartão](https://github.com/nettof/ufc-aps-4bank/blob/master/Dep%C3%B3sito%20c_%20Cart%C3%A3oCC.png)
 * ### [CDU03 - Realizar transferência](https://github.com/nettof/ufc-aps-4bank/blob/master/Tranfer%C3%AAnciaCC.png)
