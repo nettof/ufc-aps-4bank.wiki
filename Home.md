@@ -11,7 +11,7 @@ Viemos para revolucionar a forma de como você movimenta seu dinheiro!
 * [Protótipos de Interface]()
 * [Especificações Suplementar]()
 * [Regras de Domínio](https://github.com/nettof/ufc-aps-4bank/wiki/Regras-de-Dom%C3%ADnio)
-* [Modelo de Domínio]()
+* [Modelo de Domínio](https://github.com/nettof/ufc-aps-4bank/wiki/Modelo-de-Dom%C3%ADnio)
 * [Contratos de Operação]()
 * [Diagrama de Sequência]()
 * [Diagramada de Comunicação]()
