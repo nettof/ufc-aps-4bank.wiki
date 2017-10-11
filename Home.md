@@ -8,7 +8,7 @@ Viemos para revolucionar a forma de como você movimenta seu dinheiro!
 * [Visão de Negócio](https://github.com/nettof/ufc-aps-4bank/wiki/Vis%C3%A3o-de-Neg%C3%B3cio)
 * [Lista de Riscos](https://github.com/nettof/ufc-aps-4bank/wiki/Lista-de-Riscos)
 * [Casos de Uso](https://github.com/nettof/ufc-aps-4bank/wiki/Casos-de-Uso)
-* [Protótipos de Interface]()
+* [Protótipos de Interface](https://github.com/nettof/ufc-aps-4bank/wiki/Prot%C3%B3tipos-de-Interface)
 * [Especificações Suplementar](https://github.com/nettof/ufc-aps-4bank/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 * [Regras de Domínio](https://github.com/nettof/ufc-aps-4bank/wiki/Regras-de-Dom%C3%ADnio)
 * [Modelo de Domínio](https://github.com/nettof/ufc-aps-4bank/wiki/Modelo-de-Dom%C3%ADnio)
