@@ -1,1 +1,5 @@
-Editing...
+* ### [Depósito com o App](https://github.com/nettof/ufc-aps-4bank/blob/master/Dep%C3%B3sito%20c_%20App.png)
+* ### [Depósito com o Cartão]()
+* ### [Saque com o App]()
+* ### [Saque com o Cartão]()
+* ### [Transferência]()
