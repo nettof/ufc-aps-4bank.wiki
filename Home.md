@@ -15,7 +15,7 @@ Viemos para revolucionar a forma de como você movimenta seu dinheiro!
 * [Contratos de Operação](https://github.com/nettof/ufc-aps-4bank/wiki/Contratos-de-Opera%C3%A7%C3%A3o)
 * [Diagrama de Sequência](https://github.com/nettof/ufc-aps-4bank/wiki/Diagrama-de-Sequ%C3%AAncia)
 * [Diagramada de Comunicação](https://github.com/nettof/ufc-aps-4bank/wiki/Diagrama-de-Comunica%C3%A7%C3%A3o)
-* [Sobre Nós]()
+* [Sobre]()
 
 ## Equipe
 * Ícaro Mourão
