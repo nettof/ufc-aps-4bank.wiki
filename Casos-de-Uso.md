@@ -1,12 +1,12 @@
 * ### CDU01: Realizar saque
 * ### CDU02: Realizar depósito
-### Realizar tranferência
-### Realizar pagamento
-### Retirar extrato
-### Fechar conta
-### Criar conta
-### Acessar conta
-### Consultar saldo
-### Bloquear conta
-### Alterar senha
-### Consultar histórico de conta
+* ### CDU03: Realizar transferência
+* ### CDU04: Realizar pagamento
+* ### CDU05: Retirar extrato
+* ### CDU06: Fechar conta
+* ### CDU07: Criar conta
+* ### CDU08: Acessar conta
+* ### CDU09: Consultar saldo
+* ### CDU10: Bloquear conta
+* ### CDU11: Alterar senha
+* ### CDU12: Consultar histórico de conta
