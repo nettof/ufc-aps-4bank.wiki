@@ -18,6 +18,10 @@
 
 ![](https://github.com/nettof/ufc-aps-4bank/blob/master/deposito1.jpeg)
 
+#### Exemplo de operação: Saque
+
+![](https://github.com/nettof/ufc-aps-4bank/blob/master/saque1.jpeg)
+
 #### Feedback
 
 ![](https://github.com/nettof/ufc-aps-4bank/blob/master/fale%20conosco.jpeg)
