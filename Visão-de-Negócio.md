@@ -1,4 +1,3 @@
-# Visão de Negócio
 <p>A mobilidade, praticidade e rapidez das informações são marcas registradas do
 mundo atual. O fluido de dados aliado com a revolução tecnológica influenciou, ou
 mesmo obrigou, muitas empresas à desenvolverem estratégias de negócio para
