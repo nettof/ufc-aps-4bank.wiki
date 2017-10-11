@@ -8,7 +8,7 @@
 
 #### Exemplo de operação: Extrato
 
-![](https://github.com/nettof/ufc-aps-4bank/blob/master/extrato.jpeg)
+![](https://github.com/nettof/ufc-aps-4bank/blob/master/extrato1.jpeg)
 
 #### Exemplo de operação: Transferência
 
@@ -16,7 +16,7 @@
 
 #### Exemplo de operação: Depósito
 
-![](https://github.com/nettof/ufc-aps-4bank/blob/master/deposito1.jpeg)
+![](https://github.com/nettof/ufc-aps-4bank/blob/master/deposito.jpeg)
 
 #### Feedback
 
