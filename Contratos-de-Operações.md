@@ -1,4 +1,4 @@
-Operação: liberaSaque ()
+#### Operação: liberaSaque ()
 
 Referências: CDU01 – Realizar saque
 
@@ -11,7 +11,7 @@ Pós-condições:
 - Reduziu-se o saldo da Conta
 - Associou-se o Saque com o MultiBank
 
-Operação: liberaDeposito ()
+#### Operação: liberaDeposito ()
 
 Referências: CDU02 – Realizar depósito
 
@@ -24,7 +24,7 @@ Pós-condições:
 - Foi aumentado o saldo da Conta
 - Associou-se o Deposito com o MultiBank
 
-Operação: liberaTransferencia ()
+#### Operação: liberaTransferencia ()
 
 Referências: CDU03 – Realizar transferência
 
