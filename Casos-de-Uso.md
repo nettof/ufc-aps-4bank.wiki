@@ -9,4 +9,4 @@
 * ### CDU09: Consultar saldo
 * ### CDU10: Bloquear conta
 * ### CDU11: Alterar senha
-* ### [CDU12: Consultar histórico de conta](https://github.com/nettof/ufc-aps-4bank/blob/master/cdu12)
+* [CDU12: CONSULTAR HISTÓRICO DE CONTA](https://github.com/nettof/ufc-aps-4bank/blob/master/cdu12)
