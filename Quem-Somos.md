@@ -1,5 +1,4 @@
 #### Nome: Francisco Wilson Angelo Pinto
-
 Idade: 19 anos
 
 Competência: Programador
