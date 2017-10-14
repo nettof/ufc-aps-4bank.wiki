@@ -1,6 +1,6 @@
 #### Tela inicial após está logado
 
-![](https://github.com/nettof/ufc-aps-4bank/blob/master/bem-vindo.jpeg)
+![](https://github.com/nettof/ufc-aps-4bank/blob/master/imagens/telas/Bem-vindo.jpg)
 
 #### Exemplo de operação: Pagamento
 
