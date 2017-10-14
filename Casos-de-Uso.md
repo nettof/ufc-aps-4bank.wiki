@@ -1,6 +1,6 @@
 * #### [CDU01: Realizar saque](https://github.com/nettof/ufc-aps-4bank/blob/master/cdu/cdu01)
 * #### [CDU02: Realizar depósito](https://github.com/nettof/ufc-aps-4bank/blob/master/cdu/cdu02)
-* #### [CDU03: Realizar transferência](https://github.com/nettof/ufc-aps-4bank/blob/master/cdu03.md)
+* #### [CDU03: Realizar transferência](https://github.com/nettof/ufc-aps-4bank/blob/master/cdu/cdu03)
 * #### [CDU04: Realizar pagamento](https://github.com/nettof/ufc-aps-4bank/blob/master/cdu04.md)
 * #### [CDU05: Retirar extrato](https://github.com/nettof/ufc-aps-4bank/blob/master/cdu05.md)
 * #### [CDU06: Fechar conta](https://github.com/nettof/ufc-aps-4bank/blob/master/cdu06.md)
