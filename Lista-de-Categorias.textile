@@ -1,0 +1,55 @@
+**1 - Transações de negócio:**
+* Depósito
+* Saque
+* Transação
+* Pagamento
+
+**2 – Transações de linhas de item**
+* SolicitacaoSaque 
+* SolicitacaoDeposito
+* SolicitacaoTransação
+* SolicitacaoPagamento
+
+**3 - Produtos ou serviços relacionados com transação ou com linha de item de transação**
+* MultiBank
+* SistemaMultiBank
+* SistemaExterno
+
+**4 – Onde a transação é registrada**
+* SistemaBanco
+
+**5 - Papéis de pessoas ou organizações relacionadas à transação; atores no caso de uso**
+* Cliente
+* Conta
+
+**6 - Local da transação; local do serviço**
+* App
+* MultiBank
+
+**7 - Eventos notáveis, cuja hora e local geralmente precisam ser lembrados**
+* Depósito
+* Saque
+* Transação
+* Pagamento
+
+**8 - Objetos físicos**
+* DispositivoEletronico
+* MultiBank
+
+**9 - Descrição de coisas**
+* AjudaSaque
+* AjudaDeposito
+* AjudaTransacao
+* InformacoesDaConta
+
+**10 - Outros sistemas colaboradores**
+* SistemaMultiBank
+* SistemaExterno
+
+**11 - Registros de finanças, trabalho, contrato, assuntos legais**
+* Recibo
+* RegistroManutencao
+* Boleto
+
+**12 - Instrumentos financeiros**
+* DinheiroReal 
