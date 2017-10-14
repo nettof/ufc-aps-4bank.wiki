@@ -5,7 +5,7 @@
 * #### [CDU05: Retirar extrato](https://github.com/nettof/ufc-aps-4bank/blob/master/cdu05.md)
 * #### [CDU06: Fechar conta](https://github.com/nettof/ufc-aps-4bank/blob/master/cdu06.md)
 * #### [CDU07: Criar conta](https://github.com/nettof/ufc-aps-4bank/blob/master/cdu/cdu07.md)
-* #### [CDU08: Acessar conta](https://github.com/nettof/ufc-aps-4bank/blob/master/cdu08.md)
+* #### [CDU08: Acessar conta](https://github.com/nettof/ufc-aps-4bank/blob/master/cdu/cdu08.md)
 * #### [CDU09: Consultar saldo](https://github.com/nettof/ufc-aps-4bank/blob/master/cdu09.md)
 * #### [CDU10: Bloquear conta](https://github.com/nettof/ufc-aps-4bank/blob/master/cdu10.md)
 * #### [CDU11: Alterar senha](https://github.com/nettof/ufc-aps-4bank/blob/master/cdu11.md)
