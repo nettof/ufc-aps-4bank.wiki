@@ -1,0 +1,18 @@
+**Funcionalidade**
+1 – Sistema deve contar com registro e tratamento de erros, onde se armazena os erros em arquivos log para consultas futuras do administrador.
+2 – Todo acesso será mediante autenticação com login e senha.
+3 – Sistema estará disponível para caixas MultiBank e também no próprio aplicativo.
+
+**Usabilidade**
+1 – Interface de transferência deve ser convidativa, com estética e design minimalista.
+2 – Fornecer opções de ajuda para usuários iniciantes.
+3 – Fornecer orientações de procedimentos das operações.
+4 – A prática da transferência deve ser de ordem lógica e natural.
+5 – Oferecer controle ao usuário, ou seja, permitir que o usuário possa desfazer ações.
+6 – Detectar facilmente bancos através somente do número da Agência. 
+
+**Confiabilidade**
+1 – O sistema deve estar disponível 24 horas por dia, 7 dias por semana.
+2 – O sistema será capaz de tratar erros e limitar o tempo de requisição para as operações. 
+3 - Entregar corretamente as mensagens de um serviço a outro.
+4 – Se ocorrer um erro de transação, o sistema impede a transação e não altera o saldo do cliente emissor.
