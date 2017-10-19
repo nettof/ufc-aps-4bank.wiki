@@ -16,6 +16,7 @@ Viemos para revolucionar a forma de como você movimenta seu dinheiro!
 * [Contratos de Operações](https://github.com/nettof/ufc-aps-4bank/wiki/Contratos-de-Opera%C3%A7%C3%A3o)
 * [Diagrama de Sequência](https://github.com/nettof/ufc-aps-4bank/wiki/Diagrama-de-Sequ%C3%AAncia)
 * [Diagramada de Comunicação](https://github.com/nettof/ufc-aps-4bank/wiki/Diagrama-de-Comunica%C3%A7%C3%A3o)
+* [Glossário](https://drive.google.com/file/d/0B0cD5kJnbOlLdjd5RUZKLUF5V28/view?usp=sharing)
 * [Quem Somos](https://github.com/nettof/ufc-aps-4bank/wiki/Quem-Somos)
 
 ## Equipe
