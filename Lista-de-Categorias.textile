@@ -1,14 +1,14 @@
 **1 - Transações de negócio:**
-* Depósito
-* Saque
-* Transação
-* Pagamento
-
-**2 – Transações de linhas de item**
 * SolicitacaoSaque 
 * SolicitacaoDeposito
 * SolicitacaoTransação
 * SolicitacaoPagamento
+
+**2 – Transações de linhas de item**
+* Depósito
+* Saque
+* Transação
+* Pagamento
 
 **3 - Produtos ou serviços relacionados com transação ou com linha de item de transação**
 * MultiBank
