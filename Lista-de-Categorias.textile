@@ -11,9 +11,7 @@
 * Pagamento
 
 **3 - Produtos ou serviços relacionados com transação ou com linha de item de transação**
-* MultiBank
-* SistemaMultiBank
-* SistemaExterno
+* Dinheiro
 
 **4 – Onde a transação é registrada**
 * SistemaBanco
