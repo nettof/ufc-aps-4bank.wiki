@@ -5,4 +5,4 @@
 * [Padrão GRASP](https://github.com/nettof/ufc-aps-4bank/tree/master/code/GRASP)
 * [Padrão GOF](https://github.com/nettof/ufc-aps-4bank/tree/master/code/GOF)
 * [Diagramas de Atividades - 4 principais CDUs](https://github.com/nettof/ufc-aps-4bank/blob/master/activity_diagrams/ad.md)
-* [Diagramas de Máquinas de Estados]()
+* [Diagramas de Máquinas de Estados - Saque](https://github.com/nettof/ufc-aps-4bank/blob/master/statemachine_diagram/Saque.png)
