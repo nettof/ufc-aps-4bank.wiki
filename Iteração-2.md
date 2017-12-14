@@ -1,5 +1,5 @@
 * [Diagrama de Classes](https://github.com/nettof/ufc-aps-4bank/blob/master/class_diagrams/cd.md)
-* [Diagrama de Pacotes](https://github.com/nettof/ufc-aps-4bank/blob/master/package_diagram/Package-Diagram-FourBank.png)
+* [Diagrama de Pacotes](https://github.com/nettof/ufc-aps-4bank/blob/master/package_diagram/Package-Diagram.png)
 * [Código fonte - 4 principais CDUs](https://github.com/nettof/ufc-aps-4bank/tree/master/code/Codigo-fonte%20CDU/FourBank)
 * [Teste JUnit - 4 principais CDUs](https://github.com/nettof/ufc-aps-4bank/tree/master/code/Teste%20JUnit)
 * [Padrão GRASP](https://github.com/nettof/ufc-aps-4bank/tree/master/code/GRASP)
