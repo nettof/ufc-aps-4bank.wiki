@@ -1,4 +1,4 @@
-**Operação**: liberaSaque ()
+**Operação**: liberaSaque(valor : float)
 **Referências: CDU01 – Realizar saque**<br />
 **Pré-condições**: Solicitação de saque em andamento<br />
 **Pós-condições**: 
@@ -8,7 +8,7 @@
 - Reduziu-se o saldo da Conta
 - Associou-se o i com o j
 
-**Operação**: liberaDeposito ()
+**Operação**: liberaDeposito(valor : float)
 **Referências: CDU02 – Realizar depósito**<br />
 **Pré-condições**: Solicitação de depósito em andamento<br />
 **Pós-condições**: 
@@ -18,7 +18,7 @@
 - Foi aumentado o saldo da Conta
 - Associou-se o i com o j
 
-**Operação**: liberaTransferencia ()
+**Operação**: liberaTransferencia(valor : float, agenciaDestinataria : int, contaDestinataria : int)
 **Referências: CDU03 – Realizar transferência**<br />
 **Pré-condições**: Solicitação de transferência em andamento<br />
 **Pós-condições**: 
